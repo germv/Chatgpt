@@ -1,0 +1,142 @@
+{
+  "Groenstad": {
+    "zones": {
+      "Centrum": {
+        "containers": [
+          {
+            "type": "Restafval",
+            "description": "Grijze container voor niet-recyclebaar afval.",
+            "pickup_dates": [
+              "2024-06-12",
+              "2024-06-26",
+              "2024-07-10",
+              "2024-07-24"
+            ]
+          },
+          {
+            "type": "GFT",
+            "description": "Groene container voor groente-, fruit- en tuinafval.",
+            "pickup_dates": [
+              "2024-06-05",
+              "2024-06-19",
+              "2024-07-03",
+              "2024-07-17"
+            ]
+          },
+          {
+            "type": "Papier",
+            "description": "Blauwe container voor papier en karton.",
+            "pickup_dates": [
+              "2024-06-14",
+              "2024-07-12",
+              "2024-08-09"
+            ]
+          }
+        ]
+      },
+      "Noord": {
+        "containers": [
+          {
+            "type": "Restafval",
+            "description": "Grijze container voor niet-recyclebaar afval.",
+            "pickup_dates": [
+              "2024-06-19",
+              "2024-07-03",
+              "2024-07-17"
+            ]
+          },
+          {
+            "type": "PMD",
+            "description": "Doorzichtige zak voor plastic, metaal en drankkartons.",
+            "pickup_dates": [
+              "2024-06-12",
+              "2024-06-26",
+              "2024-07-10"
+            ]
+          }
+        ]
+      }
+    },
+    "sorting_guidelines": {
+      "Restafval": [
+        "Koffiepads en theezakjes",
+        "Stofzuigerzakken",
+        "Klein plastic dat niet bij PMD mag"
+      ],
+      "GFT": [
+        "Groente- en fruitresten",
+        "Tuinafval zoals bladeren en gras",
+        "Koffiedik en eierschalen"
+      ],
+      "Papier": [
+        "Kranten en tijdschriften",
+        "Kartonnen dozen",
+        "Schriftjes zonder plastic kaft"
+      ],
+      "PMD": [
+        "Plastic flessen en flacons",
+        "Metalen conservenblikken",
+        "Drankkartons"
+      ]
+    },
+    "recycling_points": [
+      {
+        "name": "Milieustraat Groenstad",
+        "address": "Industrieweg 12",
+        "opening_hours": "woe & za 09:00-16:00"
+      }
+    ],
+    "alerts": [
+      "Zet containers de avond van tevoren na 20:00 buiten.",
+      "Let op: door werkzaamheden worden de routes in juli 30 minuten eerder gereden."
+    ]
+  },
+  "Waterdam": {
+    "zones": {
+      "Dorp": {
+        "containers": [
+          {
+            "type": "Restafval",
+            "description": "Grijze container voor niet-recyclebaar afval.",
+            "pickup_dates": [
+              "2024-06-13",
+              "2024-06-27",
+              "2024-07-11"
+            ]
+          },
+          {
+            "type": "GFT",
+            "description": "Groene container voor groente-, fruit- en tuinafval.",
+            "pickup_dates": [
+              "2024-06-06",
+              "2024-06-20",
+              "2024-07-04"
+            ]
+          }
+        ]
+      }
+    },
+    "sorting_guidelines": {
+      "Restafval": [
+        "Kattenbakvulling",
+        "Vuile luiers",
+        "Stof en as"
+      ],
+      "GFT": [
+        "Gekookt eten",
+        "Onkruid",
+        "Bloemen"
+      ]
+    },
+    "recycling_points": [
+      {
+        "name": "Recyclingplein Waterdam",
+        "address": "Havenkade 3",
+        "opening_hours": "do & za 10:00-15:00"
+      }
+    ],
+    "alerts": [
+      "Containerwagens kunnen door festiviteiten vertraagd zijn in juni."
+    ]
+  }
+}
